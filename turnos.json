@@ -21,11 +21,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","Daniel","Paco","13","Carlos",""]
+          "dias":["","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"A",
@@ -42,11 +42,11 @@
       "turnos":[
         {
           "tipo":"A",
-          "dias":["","Alejandro","Reveca","Maximo","Santiago",""]
+          "dias":["Cristobal","Alejandro","Reveca","","Santiago",""]
         },
         {
           "tipo":"B",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","Ramon",""]
+          "dias":["Alejandro","Reveca","","Santiago","Ramon",""]
         },
         {
           "tipo":"A",
@@ -54,15 +54,15 @@
         },
         {
           "tipo":"B",
-          "dias":["Antoni","Joseph","Cristian","Jose","","Cristobal"]
+          "dias":["Antoni","Joseph","Cristian","Jose","Cristobal","Maximo"]
         },
         {
           "tipo":"A",
-          "dias":["","Paco","13","Carlos","Alba",""]
+          "dias":["","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"A",
@@ -79,11 +79,11 @@
       "turnos":[
         {
           "tipo":"A",
-          "dias":["","Reveca","Maximo","Santiago","Ramon",""]
+          "dias":["","Reveca","","Santiago","Ramon",""]
         },
         {
           "tipo":"B",
-          "dias":["Reveca","Maximo","Santiago","Ramon","Antoni",""]
+          "dias":["Reveca","","Santiago","Ramon","Antoni",""]
         },
         {
           "tipo":"A",
@@ -95,11 +95,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","13","Carlos","Alba","Julen",""]
+          "dias":["","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["Paco","Carlos","Alba","Julen","Aaron",""]
         },
         {
           "tipo":"A",
@@ -107,7 +107,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Claudia","Alfredo","Fernando","Daniel","","Paco"]
+          "dias":["Claudia","Alfredo","Fernando","Daniel","Paco","Maximo"]
         }
       ]
     },
@@ -116,11 +116,11 @@
       "turnos":[
         {
           "tipo":"A",
-          "dias":["","Maximo","Santiago","Ramon","Antoni",""]
+          "dias":["","","Santiago","Ramon","Antoni",""]
         },
         {
           "tipo":"B",
-          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
+          "dias":["","Santiago","Ramon","Antoni","Joseph",""]
         },
         {
           "tipo":"A",
@@ -136,7 +136,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Carlos","Alba","Julen","Aaron","Claudia",""]
+          "dias":["Carlos","Alba","Julen","Aaron","Claudia","Maximo"]
         },
         {
           "tipo":"A",
@@ -144,7 +144,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Jose","Fernando","Daniel","Paco","","13"]
+          "dias":["","Fernando","Daniel","Paco","",""]
         }
       ]
     },
@@ -177,11 +177,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","","Carlos"]
+          "dias":["Fernando","Daniel","Paco","","","Carlos"]
         }
       ]
     },
@@ -198,15 +198,15 @@
         },
         {
           "tipo":"A",
-          "dias":["Jose","Cristobal","Alejandro","Reveca","Maximo",""]
+          "dias":["Jose","Cristobal","Alejandro","Reveca","",""]
         },
         {
           "tipo":"B",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","","Santiago"]
+          "dias":["Cristobal","Alejandro","Reveca","","","Santiago"]
         },
         {
           "tipo":"A",
-          "dias":["","Julen","Aaron","Claudia","Alfredo",""]
+          "dias":["Alba","Julen","Aaron","Claudia","Alfredo",""]
         },
         {
           "tipo":"B",
@@ -214,11 +214,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","","Alba"]
+          "dias":["Daniel","Paco","","Carlos","Alba","Maximo"]
         }
       ]
     },
@@ -227,7 +227,7 @@
       "turnos":[
         {
           "tipo":"A",
-          "dias":["","Antoni","Joseph","Cristian","Jose",""]
+          "dias":["Ramon","Antoni","Joseph","Cristian","Jose",""]
         },
         {
           "tipo":"B",
@@ -235,11 +235,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","Santiago",""]
+          "dias":["Cristobal","Alejandro","Reveca","","Santiago",""]
         },
         {
           "tipo":"B",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","","Ramon"]
+          "dias":["Alejandro","Reveca","","Santiago","Ramon","Maximo"]
         },
         {
           "tipo":"A",
@@ -251,11 +251,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","","Julen"]
+          "dias":["Paco","","Carlos","Alba","","Julen"]
         }
       ]
     },
@@ -264,7 +264,7 @@
       "turnos":[
         {
           "tipo":"A",
-          "dias":["","Joseph","Cristian","Jose","Cristobal",""]
+          "dias":["Antoni","Joseph","Cristian","Jose","Cristobal",""]
         },
         {
           "tipo":"B",
@@ -272,11 +272,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","Ramon",""]
+          "dias":["Alejandro","Reveca","","Santiago","Ramon",""]
         },
         {
           "tipo":"B",
-          "dias":["Reveca","Maximo","Santiago","Ramon","","Antoni"]
+          "dias":["Reveca","","Santiago","Ramon","Antoni","Maximo"]
         },
         {
           "tipo":"A",
@@ -288,11 +288,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","","Aaron"]
+          "dias":["","Carlos","Alba","Julen","","Aaron"]
         }
       ]
     },
@@ -309,11 +309,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Reveca","Maximo","Santiago","Ramon","Antoni",""]
+          "dias":["Reveca","","Santiago","Ramon","Antoni",""]
         },
         {
           "tipo":"B",
-          "dias":["Maximo","Santiago","Ramon","Antoni","","Joseph"]
+          "dias":["","Santiago","Ramon","Antoni","","Joseph"]
         },
         {
           "tipo":"A",
@@ -321,15 +321,15 @@
         },
         {
           "tipo":"B",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"A",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["Claudia","Carlos","Alba","Julen","Aaron",""]
         },
         {
           "tipo":"B",
-          "dias":["Carlos","Alba","Julen","Aaron","","Claudia"]
+          "dias":["Carlos","Alba","Julen","Aaron","Claudia","Maximo"]
         }
       ]
     },
@@ -338,27 +338,27 @@
       "turnos":[
         {
           "tipo":"A",
-          "dias":["","Jose","Cristobal","Alejandro","Reveca",""]
+          "dias":["Cristian","Jose","Cristobal","Alejandro","Reveca",""]
         },
         {
           "tipo":"B",
-          "dias":["Jose","Cristobal","Alejandro","Reveca","Maximo",""]
+          "dias":["Jose","Cristobal","Alejandro","Reveca","",""]
         },
         {
           "tipo":"A",
-          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
+          "dias":["","Santiago","Ramon","Antoni","Joseph",""]
         },
         {
           "tipo":"B",
-          "dias":["Santiago","Ramon","Antoni","Joseph","","Cristian"]
+          "dias":["Santiago","Ramon","Antoni","Joseph","Cristian","Maximo"]
         },
         {
           "tipo":"A",
-          "dias":["","Fernando","Daniel","Paco","13",""]
+          "dias":["","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"A",
@@ -375,11 +375,11 @@
       "turnos":[
         {
           "tipo":"B",
-          "dias":["","Cristobal","Alejandro","Reveca","Maximo",""]
+          "dias":["Jose","Cristobal","Alejandro","Reveca","",""]
         },
         {
           "tipo":"A",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","Santiago",""]
+          "dias":["Cristobal","Alejandro","Reveca","","Santiago",""]
         },
         {
           "tipo":"B",
@@ -387,7 +387,7 @@
         },
         {
           "tipo":"A",
-          "dias":["Ramon","Antoni","Joseph","Cristian","","Jose"]
+          "dias":["Ramon","Antoni","Joseph","Cristian","Jose","Maximo"]
         },
         {
           "tipo":"A",
@@ -395,7 +395,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"A",
@@ -412,11 +412,11 @@
       "turnos":[
         {
           "tipo":"B",
-          "dias":["","Alejandro","Reveca","Maximo","Santiago",""]
+          "dias":["","Alejandro","Reveca","","Santiago",""]
         },
         {
           "tipo":"A",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","Ramon",""]
+          "dias":["Alejandro","Reveca","","Santiago","Ramon",""]
         },
         {
           "tipo":"B",
@@ -428,11 +428,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"A",
@@ -440,7 +440,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Aaron","Claudia","Alfredo","Fernando","","Daniel"]
+          "dias":["Aaron","Claudia","Alfredo","Fernando","Daniel","Maximo"]
         }
       ]
     },
@@ -449,11 +449,11 @@
       "turnos":[
         {
           "tipo":"B",
-          "dias":["","Reveca","Maximo","Santiago","Ramon",""]
+          "dias":["Alejandro","Reveca","","Santiago","Ramon",""]
         },
         {
           "tipo":"A",
-          "dias":["Reveca","Maximo","Santiago","Ramon","Antoni",""]
+          "dias":["Reveca","","Santiago","Ramon","Antoni",""]
         },
         {
           "tipo":"B",
@@ -461,15 +461,15 @@
         },
         {
           "tipo":"A",
-          "dias":["Joseph","Cristian","Jose","Cristobal","","Alejandro"]
+          "dias":["Joseph","Cristian","Jose","Cristobal","Alejandro","Maximo"]
         },
         {
           "tipo":"A",
-          "dias":["","13","Carlos","Alba","Julen",""]
+          "dias":["","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["","Carlos","Alba","Julen","Aaron",""]
         },
         {
           "tipo":"A",
@@ -486,11 +486,11 @@
       "turnos":[
         {
           "tipo":"B",
-          "dias":["","Maximo","Santiago","Ramon","Antoni",""]
+          "dias":["","","Santiago","Ramon","Antoni",""]
         },
         {
           "tipo":"A",
-          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
+          "dias":["","Santiago","Ramon","Antoni","Joseph",""]
         },
         {
           "tipo":"B",
@@ -510,11 +510,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Claudia","Alfredo","Fernando","Daniel","Paco",""]
+          "dias":["Claudia","Alfredo","Fernando","Daniel","Paco","Maximo"]
         },
         {
           "tipo":"B",
-          "dias":["Jose","Fernando","Daniel","Paco","","13"]
+          "dias":["Jose","Fernando","Daniel","Paco","",""]
         }
       ]
     },
@@ -547,11 +547,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","","Carlos"]
+          "dias":["Fernando","Daniel","Paco","","","Carlos"]
         }
       ]
     },
@@ -560,7 +560,7 @@
       "turnos":[
         {
           "tipo":"B",
-          "dias":["","Ramon","Antoni","Joseph","Cristian",""]
+          "dias":["Santiago","Ramon","Antoni","Joseph","Cristian",""]
         },
         {
           "tipo":"A",
@@ -568,11 +568,11 @@
         },
         {
           "tipo":"B",
-          "dias":["Jose","Cristobal","Alejandro","Reveca","Maximo",""]
+          "dias":["Jose","Cristobal","Alejandro","Reveca","",""]
         },
         {
           "tipo":"A",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","","Santiago"]
+          "dias":["Cristobal","Alejandro","Reveca","","Santiago","Maximo"]
         },
         {
           "tipo":"A",
@@ -584,11 +584,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","","Alba"]
+          "dias":["Daniel","Paco","","Carlos","","Alba"]
         }
       ]
     },
@@ -605,15 +605,15 @@
         },
         {
           "tipo":"B",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","Santiago",""]
+          "dias":["Cristobal","Alejandro","Reveca","","Santiago",""]
         },
         {
           "tipo":"A",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","","Ramon"]
+          "dias":["Alejandro","Reveca","","Santiago","","Ramon"]
         },
         {
           "tipo":"A",
-          "dias":["","Aaron","Claudia","Alfredo","Fernando",""]
+          "dias":["Julen","Aaron","Claudia","Alfredo","Fernando",""]
         },
         {
           "tipo":"B",
@@ -621,11 +621,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","","Julen"]
+          "dias":["Paco","","Carlos","Alba","Julen","Maximo"]
         }
       ]
     },
@@ -633,24 +633,16 @@
       "lunes":"2027-05-03",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Joseph","Cristian","Jose","Cristobal",""]
-        },
-        {
           "tipo":"A",
           "dias":["Joseph","Cristian","Jose","Cristobal","Alejandro",""]
         },
         {
           "tipo":"B",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","Ramon",""]
+          "dias":["","Reveca","","Santiago","Ramon",""]
         },
         {
           "tipo":"A",
-          "dias":["Reveca","Maximo","Santiago","Ramon","","Antoni"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Claudia","Alfredo","Fernando","Daniel",""]
+          "dias":[" "," "," "," "," ","Antoni"]
         },
         {
           "tipo":"B",
@@ -658,11 +650,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Aaron","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","","Aaron"]
+          "dias":[" "," "," "," "," ","Maximo"]
         }
       ]
     },
@@ -671,35 +663,31 @@
       "turnos":[
         {
           "tipo":"B",
-          "dias":["","Cristian","Jose","Cristobal","Alejandro",""]
+          "dias":["Joseph"," "," "," "," ",""]
         },
         {
           "tipo":"A",
-          "dias":["Cristian","Jose","Cristobal","Alejandro","Reveca",""]
+          "dias":["Cristian","Jose","Cristobal","Alejandro","",""]
         },
         {
           "tipo":"B",
-          "dias":["Reveca","Maximo","Santiago","Ramon","Antoni",""]
+          "dias":["Reveca","","Santiago","Ramon","Antoni",""]
         },
         {
           "tipo":"A",
-          "dias":["Maximo","Santiago","Ramon","Antoni","","Joseph"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Alfredo","Fernando","Daniel","Paco",""]
+          "dias":[" "," "," "," "," ","Maximo"]
         },
         {
           "tipo":"B",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"A",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["","Carlos","Alba","Julen","Aaron",""]
         },
         {
           "tipo":"B",
-          "dias":["Carlos","Alba","Julen","Aaron","","Claudia"]
+          "dias":[" "," "," "," "," ","Claudia"]
         }
       ]
     },
@@ -707,28 +695,20 @@
       "lunes":"2027-05-17",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Jose","Cristobal","Alejandro","Reveca",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Jose","Cristobal","Alejandro","Reveca","Maximo",""]
+          "dias":["Jose","Cristobal","Alejandro","Reveca","",""]
         },
         {
           "tipo":"B",
-          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
+          "dias":["Alfredo","Santiago","Ramon","Antoni","Joseph",""]
         },
         {
           "tipo":"A",
-          "dias":["Santiago","Ramon","Antoni","Joseph","","Cristian"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Fernando","Daniel","Paco","13",""]
+          "dias":[" "," "," "," "," ","Cristian"]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","",""]
         },
         {
           "tipo":"A",
@@ -736,7 +716,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Alba","Julen","Aaron","Claudia","","Alfredo"]
+          "dias":[" "," "," "," "," ","Maximo"]
         }
       ]
     },
@@ -744,12 +724,8 @@
       "lunes":"2027-05-24",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Cristobal","Alejandro","Reveca","Maximo",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","Santiago",""]
+          "dias":["Cristobal","Alejandro","Reveca","","",""]
         },
         {
           "tipo":"B",
@@ -757,15 +733,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Ramon","Antoni","Joseph","Cristian","","Jose"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Daniel","Paco","Paco","Carlos",""]
+          "dias":["Jose"," "," "," "," ","Maximo"]
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","",""]
         },
         {
           "tipo":"A",
@@ -773,7 +745,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Julen","Aaron","Claudia","Alfredo","","Fernando"]
+          "dias":[" "," "," "," "," ","Fernando"]
         }
       ]
     },
@@ -781,12 +753,8 @@
       "lunes":"2027-05-31",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Alejandro","Reveca","Maximo","Santiago",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","Ramon",""]
+          "dias":["Alejandro","Reveca","","Santiago","",""]
         },
         {
           "tipo":"B",
@@ -794,15 +762,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Antoni","Joseph","Cristian","Jose","","Cristobal"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Paco","13","Carlos","Alba",""]
+          "dias":["Cristobal"," "," "," "," ","Maximo"]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","",""]
         },
         {
           "tipo":"A",
@@ -810,7 +774,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Aaron","Claudia","Alfredo","Fernando","","Daniel"]
+          "dias":[" "," "," "," "," ","Daniel"]
         }
       ]
     },
@@ -818,12 +782,8 @@
       "lunes":"2027-06-07",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Reveca","Maximo","Santiago","Ramon",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Reveca","Maximo","Santiago","Ramon","Antoni",""]
+          "dias":["Reveca","Maximo","Santiago","Ramon","",""]
         },
         {
           "tipo":"B",
@@ -831,15 +791,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Joseph","Cristian","Jose","Cristobal","","Alejandro"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","13","Carlos","Alba","Julen",""]
+          "dias":[" "," "," "," "," ","Alejandro"]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["","Carlos","Alba","Julen","",""]
         },
         {
           "tipo":"A",
@@ -847,7 +803,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Claudia","Alfredo","Fernando","Daniel","","Paco"]
+          "dias":[" "," "," "," "," ","Paco"]
         }
       ]
     },
@@ -855,12 +811,8 @@
       "lunes":"2027-06-14",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Maximo","Santiago","Ramon","Antoni",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
+          "dias":["Maximo","Santiago","Ramon","Antoni","",""]
         },
         {
           "tipo":"B",
@@ -868,23 +820,15 @@
         },
         {
           "tipo":"A",
-          "dias":["Cristian","Jose","Cristobal","Alejandro","","Reveca"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Carlos","Alba","Julen","Aaron",""]
+          "dias":[" "," "," "," "," ","Reveca"]
         },
         {
           "tipo":"B",
-          "dias":["Carlos","Alba","Julen","Aaron","Claudia",""]
+          "dias":["Carlos","Alba","Julen","Aaron","",""]
         },
         {
           "tipo":"A",
           "dias":["Claudia","Alfredo","Fernando","Daniel","Paco",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Jose","Fernando","Daniel","Paco","","13"]
         }
       ]
     },
@@ -892,12 +836,8 @@
       "lunes":"2027-06-21",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Santiago","Ramon","Antoni","Joseph",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Santiago","Ramon","Antoni","Joseph","Cristian",""]
+          "dias":["Santiago","Ramon","Antoni","Joseph","",""]
         },
         {
           "tipo":"B",
@@ -905,23 +845,19 @@
         },
         {
           "tipo":"A",
-          "dias":["Jose","Cristobal","Alejandro","Reveca","","Maximo"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Alba","Julen","Aaron","Claudia",""]
+          "dias":[" "," "," "," "," ","Maximo"]
         },
         {
           "tipo":"B",
-          "dias":["Alba","Julen","Aaron","Claudia","Alfredo",""]
+          "dias":["Alba","Julen","Aaron","Claudia","",""]
         },
         {
           "tipo":"A",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","","Carlos"]
+          "dias":[" "," "," "," "," ","Carlos"]
         }
       ]
     },
@@ -929,12 +865,8 @@
       "lunes":"2027-06-28",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Ramon","Antoni","Joseph","Cristian",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Ramon","Antoni","Joseph","Cristian","Jose",""]
+          "dias":["Ramon","Antoni","Joseph","Cristian","",""]
         },
         {
           "tipo":"B",
@@ -942,23 +874,19 @@
         },
         {
           "tipo":"A",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","","Santiago"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Julen","Aaron","Claudia","Alfredo",""]
+          "dias":[" "," "," "," "," ","Santiago"]
         },
         {
           "tipo":"B",
-          "dias":["Julen","Aaron","Claudia","Alfredo","Fernando",""]
+          "dias":["Julen","Aaron","Claudia","Alfredo","",""]
         },
         {
           "tipo":"A",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","","Alba"]
+          "dias":[" "," "," "," "," ","Alba"]
         }
       ]
     },
@@ -966,12 +894,8 @@
       "lunes":"2027-07-05",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Antoni","Joseph","Cristian","Jose",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Antoni","Joseph","Cristian","Jose","Cristobal",""]
+          "dias":["Antoni","Joseph","Cristian","Jose","",""]
         },
         {
           "tipo":"B",
@@ -979,23 +903,19 @@
         },
         {
           "tipo":"A",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","","Ramon"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Aaron","Claudia","Alfredo","Fernando",""]
+          "dias":[" "," "," "," "," ","Ramon"]
         },
         {
           "tipo":"B",
-          "dias":["Aaron","Claudia","Alfredo","Fernando","Daniel",""]
+          "dias":["Aaron","Claudia","Alfredo","Fernando","",""]
         },
         {
           "tipo":"A",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","","Julen"]
+          "dias":[" "," "," "," "," ","Julen"]
         }
       ]
     },
@@ -1003,12 +923,8 @@
       "lunes":"2027-07-12",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Joseph","Cristian","Jose","Cristobal",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Joseph","Cristian","Jose","Cristobal","Alejandro",""]
+          "dias":["Joseph","Cristian","Jose","Cristobal","",""]
         },
         {
           "tipo":"B",
@@ -1016,23 +932,19 @@
         },
         {
           "tipo":"A",
-          "dias":["Reveca","Maximo","Santiago","Ramon","","Antoni"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Claudia","Alfredo","Fernando","Daniel",""]
+          "dias":[" "," "," "," "," ","Antoni"]
         },
         {
           "tipo":"B",
-          "dias":["Claudia","Alfredo","Fernando","Daniel","Paco",""]
+          "dias":["Claudia","Alfredo","Fernando","Daniel","",""]
         },
         {
           "tipo":"A",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","","Aaron"]
+          "dias":[" "," "," "," "," ","Aaron"]
         }
       ]
     },
@@ -1040,12 +952,8 @@
       "lunes":"2027-07-19",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Cristian","Jose","Cristobal","Alejandro",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Cristian","Jose","Cristobal","Alejandro","Reveca",""]
+          "dias":["Cristian","Jose","Cristobal","Alejandro","",""]
         },
         {
           "tipo":"B",
@@ -1053,192 +961,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Maximo","Santiago","Ramon","Antoni","","Joseph"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Alfredo","Fernando","Daniel","Paco",""]
+          "dias":[" "," "," "," "," ","Joseph"]
         },
         {
           "tipo":"B",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Carlos","Alba","Julen","Aaron","","Claudia"]
-        }
-      ]
-    },
-    {
-      "lunes":"2027-07-26",
-      "turnos":[
-        {
-          "tipo":"B",
-          "dias":["","Jose","Cristobal","Alejandro","Reveca",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Jose","Cristobal","Alejandro","Reveca","Maximo",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Santiago","Ramon","Antoni","Joseph","","Cristian"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Fernando","Daniel","Paco","13",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Carlos","Alba","Julen","Aaron","Claudia",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Alba","Julen","Aaron","Claudia","","Alfredo"]
-        }
-      ]
-    },
-    {
-      "lunes":"2027-08-02",
-      "turnos":[
-        {
-          "tipo":"B",
-          "dias":["","Cristobal","Alejandro","Reveca","Maximo",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Cristobal","Alejandro","Reveca","Maximo","Santiago",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Santiago","Ramon","Antoni","Joseph","Cristian",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Ramon","Antoni","Joseph","Cristian","","Jose"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Daniel","Paco","Paco","Carlos",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Alba","Julen","Aaron","Claudia","Alfredo",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Julen","Aaron","Claudia","Alfredo","","Fernando"]
-        }
-      ]
-    },
-    {
-      "lunes":"2027-08-09",
-      "turnos":[
-        {
-          "tipo":"B",
-          "dias":["","Alejandro","Reveca","Maximo","Santiago",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Alejandro","Reveca","Maximo","Santiago","Ramon",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Ramon","Antoni","Joseph","Cristian","Jose",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Antoni","Joseph","Cristian","Jose","","Cristobal"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Paco","13","Carlos","Alba",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Julen","Aaron","Claudia","Alfredo","Fernando",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Aaron","Claudia","Alfredo","Fernando","","Daniel"]
-        }
-      ]
-    },
-    {
-      "lunes":"2027-08-16",
-      "turnos":[
-        {
-          "tipo":"B",
-          "dias":["","Reveca","Maximo","Santiago","Ramon",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Reveca","Maximo","Santiago","Ramon","Antoni",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Antoni","Joseph","Cristian","Jose","Cristobal",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Joseph","Cristian","Jose","Cristobal","","Alejandro"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","13","Carlos","Alba","Julen",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Aaron","Claudia","Alfredo","Fernando","Daniel",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Claudia","Alfredo","Fernando","Daniel","","Paco"]
-        }
-      ]
-    },
-    {
-      "lunes":"2027-08-23",
-      "turnos":[
-        {
-          "tipo":"B",
-          "dias":["","Maximo","Santiago","Ramon","Antoni",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Joseph","Cristian","Jose","Cristobal","Alejandro",""]
-        },
-        {
-          "tipo":"A",
-          "dias":["Cristian","Jose","Cristobal","Alejandro","","Reveca"]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"A",
@@ -1246,15 +973,148 @@
         },
         {
           "tipo":"B",
+          "dias":[" "," "," "," "," ","Claudia"]
+        }
+      ]
+    },
+    {
+      "lunes":"2027-07-26",
+      "turnos":[
+        {
+          "tipo":"A",
+          "dias":["Jose","Cristobal","Alejandro","Reveca","",""]
+        },
+        {
+          "tipo":"B",
+          "dias":["Maximo","Santiago","Ramon","Antoni","Joseph",""]
+        },
+        {
+          "tipo":"A",
+          "dias":[" "," "," "," "," ","Cristian"]
+        },
+        {
+          "tipo":"B",
+          "dias":["Fernando","Daniel","Paco","","",""]
+        },
+        {
+          "tipo":"A",
           "dias":["Carlos","Alba","Julen","Aaron","Claudia",""]
+        },
+        {
+          "tipo":"B",
+          "dias":[" "," "," "," "," ","Alfredo"]
+        }
+      ]
+    },
+    {
+      "lunes":"2027-08-02",
+      "turnos":[
+        {
+          "tipo":"A",
+          "dias":["Cristobal","Alejandro","Reveca","Maximo","",""]
+        },
+        {
+          "tipo":"B",
+          "dias":["Santiago","Ramon","Antoni","Joseph","Cristian",""]
+        },
+        {
+          "tipo":"A",
+          "dias":[" "," "," "," "," ","Jose"]
+        },
+        {
+          "tipo":"B",
+          "dias":["Daniel","Paco","","Carlos","",""]
+        },
+        {
+          "tipo":"A",
+          "dias":["Alba","Julen","Aaron","Claudia","Alfredo",""]
+        },
+        {
+          "tipo":"B",
+          "dias":[" "," "," "," "," ","Fernando"]
+        }
+      ]
+    },
+    {
+      "lunes":"2027-08-09",
+      "turnos":[
+        {
+          "tipo":"A",
+          "dias":["Alejandro","Reveca","Maximo","Santiago","",""]
+        },
+        {
+          "tipo":"B",
+          "dias":["Ramon","Antoni","Joseph","Cristian","Jose",""]
+        },
+        {
+          "tipo":"A",
+          "dias":[" "," "," "," "," ","Cristobal"]
+        },
+        {
+          "tipo":"B",
+          "dias":["Paco","","Carlos","Alba","",""]
+        },
+        {
+          "tipo":"A",
+          "dias":["Julen","Aaron","Claudia","Alfredo","Fernando",""]
+        },
+        {
+          "tipo":"B",
+          "dias":[" "," "," "," "," ","Daniel"]
+        }
+      ]
+    },
+    {
+      "lunes":"2027-08-16",
+      "turnos":[
+        {
+          "tipo":"A",
+          "dias":["Reveca","Maximo","Santiago","Ramon","",""]
+        },
+        {
+          "tipo":"B",
+          "dias":["Antoni","Joseph","Cristian","Jose","Cristobal",""]
+        },
+        {
+          "tipo":"A",
+          "dias":[" "," "," "," "," ","Alejandro"]
+        },
+        {
+          "tipo":"B",
+          "dias":["","Carlos","Alba","Julen","",""]
+        },
+        {
+          "tipo":"A",
+          "dias":["Aaron","Claudia","Alfredo","Fernando","Daniel",""]
+        },
+        {
+          "tipo":"B",
+          "dias":[" "," "," "," "," ","Paco"]
+        }
+      ]
+    },
+    {
+      "lunes":"2027-08-23",
+      "turnos":[
+        {
+          "tipo":"A",
+          "dias":["Maximo","Santiago","Ramon","Antoni","",""]
+        },
+        {
+          "tipo":"B",
+          "dias":["Joseph","Cristian","Jose","Cristobal","Alejandro",""]
+        },
+        {
+          "tipo":"A",
+          "dias":[" "," "," "," "," ","Reveca"]
+        },
+        {
+          "tipo":"B",
+          "dias":["Carlos","Alba","Julen","Aaron","",""]
         },
         {
           "tipo":"A",
           "dias":["Claudia","Alfredo","Fernando","Daniel","Paco",""]
-        },
-        {
-          "tipo":"B",
-          "dias":["Jose","Fernando","Daniel","Paco","","13"]
         }
       ]
     },
@@ -1262,12 +1122,8 @@
       "lunes":"2027-08-30",
       "turnos":[
         {
-          "tipo":"B",
-          "dias":["","Santiago","Ramon","Antoni","Joseph",""]
-        },
-        {
           "tipo":"A",
-          "dias":["Santiago","Ramon","Antoni","Joseph","Cristian",""]
+          "dias":["Santiago","Ramon","Antoni","Joseph","",""]
         },
         {
           "tipo":"B",
@@ -1275,23 +1131,19 @@
         },
         {
           "tipo":"A",
-          "dias":["Jose","Cristobal","Alejandro","Reveca","","Maximo"]
-        },
-        {
-          "tipo":"A",
-          "dias":["","Alba","Julen","Aaron","Claudia",""]
+          "dias":[" "," "," "," "," ","Maximo"]
         },
         {
           "tipo":"B",
-          "dias":["Alba","Julen","Aaron","Claudia","Alfredo",""]
+          "dias":["Alba","Julen","Aaron","Claudia","",""]
         },
         {
           "tipo":"A",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","","Carlos"]
+          "dias":[" "," "," "," "," ","Carlos"]
         }
       ]
     },
@@ -1324,11 +1176,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","","Alba"]
+          "dias":["Daniel","Paco","","Carlos","","Alba"]
         }
       ]
     },
@@ -1361,11 +1213,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","","Julen"]
+          "dias":["Paco","","Carlos","Alba","","Julen"]
         }
       ]
     },
@@ -1398,11 +1250,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","","Aaron"]
+          "dias":["","Carlos","Alba","Julen","","Aaron"]
         }
       ]
     },
@@ -1431,11 +1283,11 @@
         },
         {
           "tipo":"B",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"A",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["","Carlos","Alba","Julen","Aaron",""]
         },
         {
           "tipo":"B",
@@ -1464,11 +1316,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","Fernando","Daniel","Paco","13",""]
+          "dias":["","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"A",
@@ -1505,7 +1357,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"A",
@@ -1538,11 +1390,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","Paco","13","Carlos","Alba",""]
+          "dias":["","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"A",
@@ -1575,11 +1427,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","13","Carlos","Alba","Julen",""]
+          "dias":["","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["","Carlos","Alba","Julen","Aaron",""]
         },
         {
           "tipo":"A",
@@ -1624,7 +1476,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Jose","Fernando","Daniel","Paco","","13"]
+          "dias":["Jose","Fernando","Daniel","Paco","",""]
         }
       ]
     },
@@ -1657,11 +1509,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","","Carlos"]
+          "dias":["Fernando","Daniel","Paco","","","Carlos"]
         }
       ]
     },
@@ -1694,11 +1546,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","","Alba"]
+          "dias":["Daniel","Paco","","Carlos","","Alba"]
         }
       ]
     },
@@ -1731,11 +1583,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","","Julen"]
+          "dias":["Paco","","Carlos","Alba","","Julen"]
         }
       ]
     },
@@ -1768,11 +1620,11 @@
         },
         {
           "tipo":"A",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"B",
-          "dias":["13","Carlos","Alba","Julen","","Aaron"]
+          "dias":["","Carlos","Alba","Julen","","Aaron"]
         }
       ]
     },
@@ -1801,11 +1653,11 @@
         },
         {
           "tipo":"B",
-          "dias":["Alfredo","Fernando","Daniel","Paco","13",""]
+          "dias":["Alfredo","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"A",
-          "dias":["13","Carlos","Alba","Julen","Aaron",""]
+          "dias":["","Carlos","Alba","Julen","Aaron",""]
         },
         {
           "tipo":"B",
@@ -1834,11 +1686,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","Fernando","Daniel","Paco","13",""]
+          "dias":["","Fernando","Daniel","Paco","",""]
         },
         {
           "tipo":"B",
-          "dias":["Fernando","Daniel","Paco","13","Carlos",""]
+          "dias":["Fernando","Daniel","Paco","","Carlos",""]
         },
         {
           "tipo":"A",
@@ -1875,7 +1727,7 @@
         },
         {
           "tipo":"B",
-          "dias":["Daniel","Paco","13","Carlos","Alba",""]
+          "dias":["Daniel","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"A",
@@ -1908,11 +1760,11 @@
         },
         {
           "tipo":"A",
-          "dias":["","Paco","13","Carlos","Alba",""]
+          "dias":["","Paco","","Carlos","Alba",""]
         },
         {
           "tipo":"B",
-          "dias":["Paco","13","Carlos","Alba","Julen",""]
+          "dias":["Paco","","Carlos","Alba","Julen",""]
         },
         {
           "tipo":"A",
